@@ -4,6 +4,7 @@ Course: Programming II
 Project: Semester Project 2  
 Student ID: KH2510432  
 Team Status: Individual work, approved by the instructor.
+
 ## 1. Project Overview
 
 Crazy Bird Challenge is a slingshot game developed using C++ and Raylib. The player has three attempts to destroy three targets.
@@ -66,12 +67,12 @@ Stage 2 commit: 1af5546
 Makefile correction: 84b64af
 
 Initial integration checkpoint: Not recorded.
-Final commit: To be confirmed after final testing.
+Previous documentation commit: 47c3065.
 ## 8. Testing and Debugging
 
 Both stages compiled and ran on macOS with Raylib 6.2. Block destruction, target destruction, scoring, winning and losing were observed.
 
-Additional edge-case testing and bug/retest documentation are pending.
+All planned gameplay tests passed according to the student’s manual testing, including pause/resume, SPACE during pause, and boost reset on the next launch.
 
 ## 9. Conclusion
 

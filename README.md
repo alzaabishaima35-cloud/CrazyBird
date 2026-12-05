@@ -40,4 +40,4 @@ Raylib graphics library.
 ChatGPT assisted with code generation and feature implementation.
 
 ## Known Issues
-The project was developed individually with instructor approval. Some edge-case tests are pending.
+No issues were reported during the completed tests. Individual work was approved by the instructor.
