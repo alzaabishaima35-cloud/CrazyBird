@@ -11,4 +11,4 @@ Stage2: Stage2.cpp
 	$(CXX) $(CXXFLAGS) Stage2.cpp $(LIBS) -o Stage2
 
 clean:
-	rm -f Stage1 Stage2f
+	rm -f Stage1 Stage2
