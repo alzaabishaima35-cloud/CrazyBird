@@ -3,8 +3,7 @@
 Course: Programming II  
 Project: Semester Project 2  
 Student ID: KH2510432  
-Team Status: Individual work, pending instructor approval.
-
+Team Status: Individual work, approved by the instructor.
 ## 1. Project Overview
 
 Crazy Bird Challenge is a slingshot game developed using C++ and Raylib. The player has three attempts to destroy three targets.
@@ -57,7 +56,7 @@ Example 2:
 
 ## 7. Collaboration and Version Control
 
-The project is currently being developed individually. Partner contributions and partner reviews have not been completed. Instructor approval is pending.
+The project was developed individually with instructor approval.
 
 Repository link:
 https://github.com/alzaabishaima35-cloud/CrazyBird

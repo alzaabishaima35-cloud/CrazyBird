@@ -40,4 +40,4 @@ Raylib graphics library.
 ChatGPT assisted with code generation and feature implementation.
 
 ## Known Issues
-Full edge-case testing is pending. Individual project approval and teamwork requirements are pending.
+The project was developed individually with instructor approval. Some edge-case tests are pending.
