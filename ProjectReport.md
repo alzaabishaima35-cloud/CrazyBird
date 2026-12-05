@@ -59,10 +59,15 @@ Example 2:
 
 The project is currently being developed individually. Partner contributions and partner reviews have not been completed. Instructor approval is pending.
 
-Repository link: Pending.
-Checkpoint references: Pending.
-Final commit: Pending.
+Repository link:
+https://github.com/alzaabishaima35-cloud/CrazyBird
 
+Stage 1 commit: ab6f656
+Stage 2 commit: 1af5546
+Makefile correction: 84b64af
+
+Initial integration checkpoint: Not recorded.
+Final commit: To be confirmed after final testing.
 ## 8. Testing and Debugging
 
 Both stages compiled and ran on macOS with Raylib 6.2. Block destruction, target destruction, scoring, winning and losing were observed.
